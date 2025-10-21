@@ -1,0 +1,79 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(230, 227, 227);
+}
+.banner{
+    background-image: url(imagens/BANNER.avif);
+    background-repeat: no-repeat;
+    border-radius:25px ;
+    height: 400px;
+    width: 900px;
+    display: 130px;
+    justify-content: center;
+    background-position:center;
+    margin-left: 235px;
+    margin-top: 50px;
+    flex-direction: column;
+
+}
+#cardapio{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 10px;
+    grid-template-areas: 
+    "banner banner banner"
+    "aroma cappuccino mocha"
+    "pao torrada bolo"
+    ;
+    height: 100vh;
+    margin-left: 80px;
+   
+
+}
+.banner{
+    grid-area: banner;
+}
+.aroma{
+    grid-area: aroma;
+    
+}
+.cappuccino{
+    grid-area: cappuccino;
+
+}
+.mocha{
+    grid-area: mocha;
+
+}
+.pao{
+    grid-area: pao;
+    
+
+}
+.torrada{
+    grid-area: torrada;
+
+}
+.bolo{
+    grid-area: bolo;
+}
+.img{
+    width: 275px;
+    border-radius: 20px;
+    
+}
+.footer{
+    text-align: center;
+}
+.pedir{
+    height: 30px;
+    width: 350px;
+    border: 20px;
+    border-radius: 10px;
+}
+  
